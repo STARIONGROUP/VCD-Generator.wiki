@@ -23,15 +23,7 @@ The **VCD-Generator** can be installed as a dotnet tool from https://nuget.org.
 
 > dotnet tool install --global vcdg
 
-# Run
-
-Run the following command:
-
-> vcdg --requirements-file requirements.xlsx --source-directory . -o results.xlsx
-
-Or in short form:
-
-> vcdg -rf requirements.xlsx -sd . -o results.xlsx
+have a look at the [[Quick Start|Quick-start]] for more information on how
 
 # Build Status
 

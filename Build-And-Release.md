@@ -38,7 +38,7 @@ dotnet pack --version-suffix "rcxy" -c Debug
 In case you want to push the new nugets to https://nuget.org use the following command. You will require an API Key. This needs to be repeated for each nuget that needs to be published.
 
 ```
-dotnet push VCD-Generator.MAJOR.MINOR.PATCH-rcxy.nupkg -Source https://api.nuget.org/v3/index.json -ApiKey "your-api-key"
+dotnet push VCD-Generator/nupkg/vcdg.MAJOR.MINOR.PATCH-rcxy.nupkg -Source https://api.nuget.org/v3/index.json -ApiKey "your-api-key"
 ```
 
 ### release
@@ -47,11 +47,11 @@ First `clean` the solution and then `pack`. The pack command will build and crea
 
 ```
 dotnet clean -c Release VCD-Generator.sln
-dotnet pack --include-source -c Release VCD-Generator.sln -o .
+dotnet pack --include-source -c Release VCD-Generator.sln
 ```
 
 In case you want to push the new nugets to https://nuget.org use the following command. You will require an API Key. This needs to be repeated for each nuget that needs to be published.
 
 ```
-dotnet nuget push VCD-Generator.MAJOR.MINOR.PATCH.nupkg -s https://api.nuget.org/v3/index.json -k "your-api-key"
+dotnet nuget push VCD-Generator/nupkg/vcdg.MAJOR.MINOR.PATCH.nupkg -s https://api.nuget.org/v3/index.json -k "your-api-key"
 ```
