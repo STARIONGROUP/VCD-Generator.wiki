@@ -40,7 +40,7 @@ dotnet test VCD-Generator.sln --logger:"nunit;LogFilePath=TestResults/{assembly}
 Run the `vcdg` tool and generate the report
 
 ```
-vcdg -rf VCD-Generator.Tests/Data/Requirements.xlsx -sd . -o vcd-report.xlsx
+vcdg -rf VCD-Generator.Tests/Data/Requirements.xlsx --requirements-sheet-name requirements --requirements-id-column Identifier --requirements-text-column "Requirement Text" --source-directory . --output-report vcd-report.xlsx
 ```
 ## Inspect
 
