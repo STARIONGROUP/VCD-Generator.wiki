@@ -34,3 +34,14 @@ Run the unit tests using the following command:
 ```
 dotnet test VCD-Generator.sln --logger:"nunit;LogFilePath=TestResults/{assembly}.Result.xml" -- NUnit.ShowInternalProperties=true
 ```
+
+## Generate Report
+
+Run the `vcdg` tool and generate the report
+
+```
+vcdg -rf VCD-Generator.Tests/Data/Requirements.xlsx -sd . -o vcd-report.xlsx
+```
+## Inspect
+
+Open the vcd-report.xlsx file and put a smile on your face
